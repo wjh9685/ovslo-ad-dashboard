@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>주소가 바뀌었습니다</title>
+<style>body{font-family:Pretendard,"Malgun Gothic",sans-serif;background:#eef2fb;color:#111;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;box-sizing:border-box;text-align:center}a{color:#2b6bff;font-weight:700}</style></head>
+<body><main id="m"><h1>주소가 바뀌었습니다</h1><p><a id="a" href="https://lua-ad-dashboard.github.io/">https://lua-ad-dashboard.github.io</a></p></main>
+<script>
+// 카페24 앱 승인 뒤 돌아오는 주소로도 쓰인다. 그때(code, error, state가 붙음)는 넘기지 않는다
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.has('code') || q.has('error') || q.has('state')) { document.getElementById('m').innerHTML = '<h1>카페24 응답을 받았습니다</h1><p>주소창의 주소 전체를 복사해서 연결 프로그램 창에 붙여넣어 주세요. 채팅에는 보내지 마세요.</p>'; return; }
+  location.replace('https://lua-ad-dashboard.github.io/' + location.hash);
+})();
+</script></body></html>
